@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARKHO WAY | El ADN de ARKHO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="container hero">
+            <img src="logos_extracted/Logos/Logo ARKHO-blanco.png" alt="ARKHO Logo" class="header-logo">
+            <h1>ARKHO WAY</h1>
+            <p>Líder, bienvenido al framework que asegura la eficiencia, calidad y entrega continua de valor en cada uno
+                de nuestros proyectos.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro container">
+            <div class="section-title">
+                <h2>¿Por qué ARKHO WAY?</h2>
+                <p>Nuestra metodología no es un conjunto de reglas, es un ecosistema diseñado para maximizar el éxito de
+                    cada entrega a través de tres pilares fundamentales:</p>
+            </div>
+            <div class="intro-pillars">
+                <div class="pillar">
+                    <h3>PMI (Gobernanza)</h3>
+                    <p><strong>El Porqué:</strong> Para garantizar el control, la gestión de riesgos y la transparencia.
+                        Sin gobernanza, la agilidad se convierte en caos.</p>
+                    <a href="https://www.pmi.org/" target="_blank" class="pillar-link">Ver más
+                        sobre PMI →</a>
+                </div>
+                <div class="pillar">
+                    <h3>DAD (Valor)</h3>
+                    <p><strong>El Porqué:</strong> Para asegurar que cada línea de código y cada tarea estén alineadas
+                        con los objetivos estratégicos del negocio del cliente.</p>
+                    <a href="https://www.pmi.org/search#q=dad" target="_blank" class="pillar-link">Ver más sobre
+                        DAD →</a>
+                </div>
+                <div class="pillar">
+                    <h3>Scrum (Ejecución)</h3>
+                    <p><strong>El Porqué:</strong> Para permitir la adaptabilidad, el feedback temprano y un ritmo de
+                        entrega constante y predecible.</p>
+                    <a href="https://www.scrumguides.org/scrum-guide.html" target="_blank" class="pillar-link">Ver más
+                        sobre Scrum →</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="methodology container">
+            <div class="section-title">
+                <h2>Nuestra Metodología</h2>
+                <p>Haz clic en cada capa para descubrir cómo liderar bajo el estándar ARKHO.</p>
+            </div>
+
+            <div class="grid">
+                <!-- PMO Card -->
+                <div class="card" onclick="openModal('pmo')">
+                    <div class="card-icon">🛡️</div>
+                    <h3>Gestión del Proyecto (PMO)</h3>
+                    <p>Gobernanza simplificada para mantener el control, mitigar riesgos y asegurar la visibilidad total
+                        ante los stakeholders.</p>
+                    <div class="card-action">Más info de interés →</div>
+                </div>
+
+                <!-- DAD Card -->
+                <div class="card" onclick="openModal('dad')">
+                    <div class="card-icon">🎯</div>
+                    <h3>Visión del Entregable (Valor)</h3>
+                    <p>Priorización estratégica basada en impacto de negocio. Alineamos la tecnología con los objetivos
+                        reales del cliente.</p>
+                    <div class="card-action">Más info de interés →</div>
+                </div>
+
+                <!-- Scrum Card -->
+                <div class="card" onclick="openModal('scrum')">
+                    <div class="card-icon">🔄</div>
+                    <h3>Ejecución Ágil (Sprints)</h3>
+                    <p>Sprints semanales con objetivos claros y feedback constante. Adaptabilidad y resultados tangibles
+                        desde el primer día.</p>
+                    <div class="card-action">Más info de interés →</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="lifecycle container">
+            <div class="section-title">
+                <h2>Ciclo de Vida del Proyecto</h2>
+                <p>Desde la primera oportunidad hasta el soporte post-implementación, así es como damos vida a tus
+                    proyectos
+                    en ARKHO.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-stage="Lead">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>1. Lead / Oportunidad</h3>
+                        <p class="responsible"><strong>Responsable:</strong> Account Manager</p>
+                        <p>Calificación comercial y técnica para asegurar viabilidad y alineación estratégica.</p>
+                        <ul class="deliverables">
+                            <li>Ficha de oportunidad (HubSpot)</li>
+                            <li>Validación técnica inicial</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-stage="Setup">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2. SetUp / Pre Kick Off</h3>
+                        <p class="responsible"><strong>Responsable:</strong> Delivery Manager / Project Lead</p>
+                        <p>Alineación del equipo y cliente sobre alcance, arquitectura y plan de trabajo.</p>
+                        <ul class="deliverables">
+                            <li>Checklist de prerrequisitos</li>
+                            <li>Planificación inicial (ClickUp)</li>
+                            <li>Plan de mitigación de riesgos</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-stage="Kickoff">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>3. Kick Off</h3>
+                        <p class="responsible"><strong>Responsable:</strong> Project Lead</p>
+                        <p>Lanzamiento oficial, formalización de alcance y reglas de colaboración.</p>
+                        <ul class="deliverables">
+                            <li>Alcance confirmado</li>
+                            <li>Asignación de equipo</li>
+                            <li>Presentación de Kick Off</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-stage="Execution">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>4. Ejecución / Seguimiento</h3>
+                        <p class="responsible"><strong>Responsable:</strong> Project Lead / Tech Lead</p>
+                        <p>Gestión diaria, cumplimiento del plan y entrega continua de valor.</p>
+                        <ul class="deliverables">
+                            <li>Seguimiento al plan (ClickUp)</li>
+                            <li>Estatus semanal (Interno/Cliente)</li>
+                            <li>Documentación (Confluence)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-stage="Changes">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>5. Gestión de Cambios</h3>
+                        <p class="responsible"><strong>Responsable:</strong> Project Lead</p>
+                        <p>Control formal de variaciones en alcance, costos o tiempos.</p>
+                        <ul class="deliverables">
+                            <li>Registro de cambios</li>
+                            <li>Bitácora de decisiones</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-stage="Closure">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>6. Cierre</h3>
+                        <p class="responsible"><strong>Responsable:</strong> Project Lead</p>
+                        <p>Aceptación formal, lecciones aprendidas y transferencia de conocimiento.</p>
+                        <ul class="deliverables">
+                            <li>Acta de cierre firmada</li>
+                            <li>Documentación del caso de éxito</li>
+                            <li>Tech Talk</li>
+                            <li>Encuesta de feedback</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-stage="Warranty">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>7. Garantía / Continuidad</h3>
+                        <p class="responsible"><strong>Responsable:</strong> Delivery Manager</p>
+                        <p>Soporte post-implementación y traspaso a Cloud Services.</p>
+                        <ul class="deliverables">
+                            <li>Registro de tickets (ClickUp)</li>
+                            <li>Traspaso operacional</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="leader-tips">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Tips para Project Leaders & DMs</h2>
+                    <p>Consejos prácticos para el día a día en la ejecución de ARKHO WAY.</p>
+                </div>
+                <div class="tips-container">
+                    <div class="tip-item">
+                        <h4>La PMO es tu aliada</h4>
+                        <p>Cuenta con la gobernanza para proteger tu proyecto. Es tu fuente de datos y argumentos para
+                            que cada decisión que tomes sea indiscutible</p>
+                    </div>
+                    <div class="tip-item">
+                        <h4>Foco en el Valor, no solo en el Ticket</h4>
+                        <p>Asegúrate de que el equipo entienda POR QUÉ estamos construyendo cada funcionalidad. Si no
+                            genera valor, cuestiona su prioridad.</p>
+                    </div>
+                    <div class="tip-item">
+                        <h4>Feedback Temprano = Menos Re-trabajo</h4>
+                        <p>No esperes al final del sprint para mostrar avances. Involucra al cliente en revisiones
+                            constantes para ajustar el rumbo rápido.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <img src="logos_extracted/Logos/Logo ARKHO-blanco.png" alt="ARKHO Logo" class="footer-logo">
+            <p class="footer-standard">ARKHO WAY ES NUESTRO ESTÁNDAR INNEGOCIABLE</p>
+            <p>La profundidad se adapta al contexto, pero nuestros principios de calidad y valor permanecen constantes.
+            </p>
+            <p style="margin-top: 2rem; opacity: 0.6; font-size: 0.8rem;">&copy; 2026 ARKHO. Todos los derechos
+                reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Details -->
+    <div id="detailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modalBody">
+                <!-- Content injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
